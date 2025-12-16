@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art&Design Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- About Modal -->
+    <div id="about-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-body">
+                <div class="modal-left">
+                    <h2 class="modal-name">최석영</h2>
+                    <div class="modal-image-container">
+                        <img src="pic.jpg" alt="Choi Seok-young" class="modal-image">
+                    </div>
+                </div>
+                <div class="modal-right">
+                    <ul class="modal-info">
+                        <li><strong>학교 :</strong> 조선대학교</li>
+                        <li><strong>학과 :</strong> 디자인공학과</li>
+                        <li><strong>학년 :</strong> 1학년</li>
+                    </ul>
+                    <p class="modal-desc">
+                        정보 콘텐츠 디자인을 더 배워<br>
+                        UI/UX 쪽을 공부 해보고 싶습니다.
+                    </p>
+                    <button class="next-btn">Next <span style="font-size:1.2em;">&rarr;</span></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Works Modal -->
+    <div id="works-modal" class="modal">
+        <div class="modal-content works-content">
+            <span class="close-btn works-close">&times;</span>
+            <h2 class="modal-title">나의 작업</h2>
+            <div class="masonry-grid">
+                <div class="masonry-item"><img src="qwe/1759201363584-86b06252-f63e-42bc-9892-fe903b06634f_1.jpg"
+                        alt="Work 1"></div>
+                <div class="masonry-item"><img src="qwe/1765857050662-a7a61c95-ae8e-47ac-b2be-5b2abcc24c53_1.jpg"
+                        alt="Work 2"></div>
+                <div class="masonry-item"><img src="qwe/1765857918532-6610b7ed-817a-47df-8db4-10ec098a5e7a_1.jpg"
+                        alt="Work 3"></div>
+                <div class="masonry-item"><img src="qwe/20253797 최석영 블랜더 금붕어.png" alt="Blender Goldfish"></div>
+                <div class="masonry-item"><img src="qwe/20253797 최석영 의자.png" alt="Chair Design"></div>
+                <div class="masonry-item"><img src="qwe/20253797 최석영 편집디자인 포스터.jpg" alt="Editorial Poster"></div>
+                <div class="masonry-item"><img src="qwe/스크린샷 2025-12-16 124843.png" alt="Screenshot 1"></div>
+                <div class="masonry-item"><img src="qwe/스크린샷 2025-12-16 124936.png" alt="Screenshot 2"></div>
+                <div class="masonry-item"><img src="qwe/스크린샷 2025-12-16 130826.png" alt="Screenshot 3"></div>
+                <div class="masonry-item"><img src="qwe/폰트웹.png" alt="Font Web"></div>
+            </div>
+            <button class="next-btn-works next-btn" style="margin-top: 40px; float: right;">Next <span
+                    style="font-size:1.2em;">&rarr;</span></button>
+        </div>
+    </div>
+
+    <!-- Social Modal -->
+    <div id="social-modal" class="modal">
+        <div class="modal-content social-content">
+            <span class="close-btn social-close">&times;</span>
+            <div class="social-body">
+                <h2 class="modal-title social-title">Contact & Social</h2>
+
+                <div class="contact-group">
+                    <div class="contact-item">
+                        <span class="label">Email</span>
+                        <span class="value">syoung6275@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="label">Phone</span>
+                        <span class="value">010-8011-6275</span>
+                    </div>
+                </div>
+
+                <div class="social-links-group">
+                    <div class="social-row">
+                        <div class="social-info">
+                            <span class="label">Instagram</span>
+                            <span class="value">csyxong</span>
+                        </div>
+                        <a href="https://www.instagram.com/csyxong/" target="_blank" class="social-link-btn">Visit <span
+                                style="font-size:1.1em;">&nearr;</span></a>
+                    </div>
+
+                    <div class="social-row">
+                        <div class="social-info">
+                            <span class="label">YouTube</span>
+                            <span class="value">석영</span>
+                        </div>
+                        <a href="https://www.youtube.com/@snow_.flos22" target="_blank" class="social-link-btn">Visit
+                            <span style="font-size:1.1em;">&nearr;</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">Art&Design</a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">소개</a></li>
+                    <li><a href="#works" class="nav-link">작품</a></li>
+                    <li><a href="#social" class="nav-link">소셜</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="bg-glow"></div>
+    <main class="main">
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title fade-in">Art<span class="accent-text">&</span>Design</h1>
+                <p class="hero-subtitle fade-in delay-1">focus me</p>
+                <div class="fade-in delay-2">
+                    <button class="start-btn">시작</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
